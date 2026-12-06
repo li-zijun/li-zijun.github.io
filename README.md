@@ -1,9 +1,10 @@
 # Zijun Li — Academic Website
 
-A static academic website for Zijun Li, with three independent pages:
+A static academic website for Zijun Li, with four independent pages:
 
 - `index.html`: biography, research interests, education, and research experience.
 - `publications.html`: publications and the granted invention patent.
+- `awards.html`: selected honors and awards.
 - `moments.html`: event photographs, dates, and locations.
 - `patents.html`: redirect for older patent links.
 

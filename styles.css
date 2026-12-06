@@ -168,6 +168,12 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1rem;
 .moment-photo img{border-radius:4px}
 .moment-photo figcaption{margin-top:.65rem}
 .moment-photo-toggle .moment-photo{margin-top:.75rem}
+.award{border-bottom:1px solid var(--line);margin-bottom:1.5rem;padding-bottom:1.5rem}
+.award:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.award h3{font-size:1.125rem;line-height:1.5;margin:0 0 .35rem}
+.award-year{font-size:.875rem;color:var(--accent);margin:0 0 .3rem}
+.award-detail{font-size:.9375rem;color:var(--muted);margin:0}
+.award-link{font-size:.875rem;margin:.5rem 0 0}
 @media(min-width:1280px){
   .has-page-toc .topbar{max-width:1440px}
   .has-page-toc .page{max-width:1440px;grid-template-columns:220px minmax(0,1fr) 190px;column-gap:2.5rem;row-gap:0}
@@ -178,4 +184,5 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1rem;
 }
 @media(max-width:720px){html{scroll-padding-top:var(--nav-height,90px)}.page-toc{margin:0 0 1.75rem}.page-toc a{padding:.55rem .65rem;font-size:.875rem}}
 @media(max-width:720px){.moments-page .profile{display:none}.moment h3{font-size:1.125rem}.moment{margin-bottom:2rem;padding-bottom:2rem}}
+@media(max-width:720px){.awards-page .profile{display:none}}
 @media print{.has-page-toc .page{display:block}.page-toc{display:none}}
