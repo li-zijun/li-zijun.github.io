@@ -20,5 +20,5 @@ See the [GitHub Pages quickstart](https://docs.github.com/en/pages/quickstart) a
 
 ## Editing
 
-Edit the HTML files to update content, `styles.css` to change appearance, and `script.js` for the page directory, citation copying, shared likes, and older links. Each page has an in-page directory. Keep asset filenames and links consistent. The portrait, original paper figures, event photographs, and Chinese name signature are self-hosted under `assets/`.
+Edit the HTML files to update content, `styles.css` to change appearance, and `script.js` for the page directory, citation copying, shared likes, and older links. About, Publications & Patents, and Moments have in-page directories. Keep asset filenames and links consistent. The portrait, original paper figures, event photographs, and Chinese name signature are self-hosted under `assets/`.
 

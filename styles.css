@@ -173,7 +173,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1rem;
 .award h3{font-size:1.125rem;line-height:1.5;margin:0 0 .35rem}
 .award-year{font-size:.875rem;color:var(--accent);margin:0 0 .3rem}
 .award-detail{font-size:.9375rem;color:var(--muted);margin:0}
-.award-link{font-size:.875rem;margin:.5rem 0 0}
 @media(min-width:1280px){
   .has-page-toc .topbar{max-width:1440px}
   .has-page-toc .page{max-width:1440px;grid-template-columns:220px minmax(0,1fr) 190px;column-gap:2.5rem;row-gap:0}
