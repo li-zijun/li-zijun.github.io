@@ -3,7 +3,8 @@
   const routes = {
     about: { page: 'about', href: '/' },
     publications: { page: 'publications', href: 'publications.html' },
-    patents: { page: 'publications', href: 'publications.html#patents' }
+    patents: { page: 'publications', href: 'publications.html#patents' },
+    'open-source': { page: 'open-source', href: 'open-source.html' }
   };
 
   // Preserve links shared before the site was divided into separate pages.
@@ -81,25 +82,28 @@
   updateCurrentEntry();
 })();
 
-document.querySelectorAll('[data-citation]').forEach(function(button) {
+document.querySelectorAll('[data-citation], [data-copy]').forEach(function(button) {
+  const defaultLabel = button.dataset.copyLabel || 'Copy BibTeX';
   button.addEventListener('click', async function() {
-    const citation = document.getElementById(button.dataset.citation);
+    const targetId = button.dataset.citation || button.dataset.copy;
+    const target = document.getElementById(targetId);
     const status = document.getElementById('copy-status');
+    if (!target) return;
     try {
       if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(citation.textContent);
+      await navigator.clipboard.writeText(target.textContent);
       button.textContent = 'Copied';
-      status.textContent = 'BibTeX citation copied to clipboard.';
+      if (status) status.textContent = 'Copied to clipboard.';
     } catch (error) {
       const range = document.createRange();
-      range.selectNodeContents(citation);
+      range.selectNodeContents(target);
       const selection = window.getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
       button.textContent = 'Selected — copy manually';
-      status.textContent = 'Citation selected. Use your device’s copy command to copy it.';
+      if (status) status.textContent = 'Text selected. Use your device’s copy command to copy it.';
     }
-    window.setTimeout(function() { button.textContent = 'Copy BibTeX'; }, 3500);
+    window.setTimeout(function() { button.textContent = defaultLabel; }, 3500);
   });
 });
 
